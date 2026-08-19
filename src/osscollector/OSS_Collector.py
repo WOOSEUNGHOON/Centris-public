@@ -113,7 +113,7 @@ def hashing(repoPath):
 								resDict[funcHash] = []
 							resDict[funcHash].append(storedPath)
 
-							lineCnt += len(lines)
+							lineCnt += funcEndLine - funcStartLine + 1
 							funcCnt += 1
 
 				except subprocess.CalledProcessError as e:
